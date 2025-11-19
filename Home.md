@@ -19,8 +19,7 @@ cd/home/cumpleannos-junji```
      Ingresado a la ruta, se debe descargar las modificaciones que se han realzado en Github.
    
    ```
-git pull origin main
-```
+git pull origin main```
 
 **4. Reiniciar y Levantar el sistema**
 
