@@ -21,14 +21,16 @@ cd/home/cumpleannos-junji`
    `git pull origin main`
 
 
-**4. Reiniciar y Levantar el sistema**
+###4. Reiniciar y Levantar el sistema
 
 
     Descargado las actualizaciones, se procede a reiniciar el programa.
 
 
-    `venv\Scripts\activate`
+    venv\Scripts\activate
 
-     `cd Flask/app`
+    cd Flask/app
+    
+    python3 main.py
 
 
