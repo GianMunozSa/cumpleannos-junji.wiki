@@ -31,14 +31,17 @@ git pull origin main
 
 
 ```sh
+# a. Iniciar el entorno virtual
 venv\Scripts\activate
 ```
 
 ```sh
+# b. Navega a la carpeta del programa
 cd Flask/app
 ```
 
 ```sh
+# c. Levantar el sistema 
 python3 main.py
 ```
 
