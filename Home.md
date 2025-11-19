@@ -21,6 +21,7 @@ cd/home/cumpleannos-junji```
    ```
 git pull origin main```
 
+
 **4. Reiniciar y Levantar el sistema**
 
 
