@@ -19,7 +19,9 @@ Desplegar Cambios a Servidor
 
      Ingresado a la ruta, se debe descargar las modificaciones que se han realzado en Github.
    
-   `git pull origin main`
+```sh 
+git pull origin main
+```
 
 
 ### 4\. Reiniciar y Levantar el sistema
@@ -28,10 +30,13 @@ Desplegar Cambios a Servidor
     Descargado las actualizaciones, se procede a reiniciar el programa.
 
 
-    venv\Scripts\activate
-
-    cd Flask/app
-    
-    python3 main.py
-
+```sh
+venv\Scripts\activate
+```
+```sh
+cd Flask/app
+```
+```sh
+python3 main.py
+```
 
