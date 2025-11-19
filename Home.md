@@ -10,7 +10,8 @@ Desplegar Cambios a Servidor
 
       Una vez ingresado al servidor, debes dirigirte a la ubicación del  repositorio, la ruta es:
 
-   `cd/home/cumpleannos-junji`
+   ```
+cd/home/cumpleannos-junji```
 
 **3. Descargar cambios de Github**
 
