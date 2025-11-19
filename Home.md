@@ -27,8 +27,9 @@ git pull origin main```
     Descargado las actualizaciones, se procede a reiniciar el programa.
 
 
-    `venv\Scripts\activate`
+    ```
+venv\Scripts\activate```
 
-     cd Flask/app
+     ````cd Flask/app````
 
 
