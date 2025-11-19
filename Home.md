@@ -26,9 +26,7 @@ git pull origin main
 
 ### 4\. Reiniciar y Levantar el sistema
 
-
-    Descargado las actualizaciones, se procede a reiniciar el programa.
-
+    Descargado las actualizaciones, se procede a reiniciar el programa:
 
 ```sh
 # a. Iniciar el entorno virtual
