@@ -6,6 +6,6 @@ Desplegar Cambios a Servidor
 
       En servidor UBUNTU debes ingresar el nombre de usuario y credenciales de acceso
 
-**2. Navegar al directorio **
+**2. Navegar al directorio**
 
    `cd/home/cumpleannos-junji`
