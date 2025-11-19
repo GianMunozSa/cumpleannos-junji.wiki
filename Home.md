@@ -30,6 +30,6 @@ git pull origin main```
     ```
 venv\Scripts\activate```
 
-     ````cd Flask/app````
+     ```cd Flask/app```
 
 
