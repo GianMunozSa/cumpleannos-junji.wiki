@@ -13,7 +13,7 @@ Desplegar Cambios a Servidor
 
    ` cd/home/cumpleannos-junji `
 
-###3\. Descargar cambios de Github**
+### 3\. Descargar cambios de Github**
 
      Ingresado a la ruta, se debe descargar las modificaciones que se han realzado en Github.
    
