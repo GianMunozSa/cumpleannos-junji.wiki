@@ -33,9 +33,11 @@ git pull origin main
 ```sh
 venv\Scripts\activate
 ```
+
 ```sh
 cd Flask/app
 ```
+
 ```sh
 python3 main.py
 ```
