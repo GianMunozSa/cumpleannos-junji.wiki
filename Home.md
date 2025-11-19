@@ -9,8 +9,7 @@ Desplegar Cambios a Servidor
 
 **2. Navegar al directorio**
 
-      Una vez ingresado al servidor, debes dirigirte a la ubicación del  repositorio, la ruta es:
-
+      Una vez ingresado al servidor, debes dirigirte a la ubicación del  repositorio, la ruta es:`
 
    ```
 cd/home/cumpleannos-junji```
@@ -25,7 +24,9 @@ git pull origin main
 
 **4. Reiniciar y Levantar el sistema**
 
+
     Descargado las actualizaciones, se procede a reiniciar el programa.
+
 
     `venv\Scripts\activate`
 
