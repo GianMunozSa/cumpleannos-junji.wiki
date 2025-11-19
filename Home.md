@@ -21,7 +21,7 @@ cd/home/cumpleannos-junji`
    `git pull origin main`
 
 
-###4.\ Reiniciar y Levantar el sistema
+### 4.\ Reiniciar y Levantar el sistema
 
 
     Descargado las actualizaciones, se procede a reiniciar el programa.
