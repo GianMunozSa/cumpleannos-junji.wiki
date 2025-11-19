@@ -8,4 +8,5 @@ Desplegar Cambios a Servidor
 
 **2. Navegar al directorio**
       Una vez ingresado al servidor, debes dirigirte a la ubicación del  repositorio, la ruta es:
+
    `cd/home/cumpleannos-junji`
