@@ -34,7 +34,7 @@ venv\Scripts\activate
 
 ```sh
 # b. Navega a la carpeta del programa
-cd Flask/app
+cd /home/cumpleannos-junji 
 ```
 
 ```sh
